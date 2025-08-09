@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("https://t3.ftcdn.net/jpg/02/74/32/72/360_F_274327214_MBGzl5H2faOyamApIU80H7Z9lhxOTNkg.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        }
+        h1{
+            color:white;
+          font-style: italic;
+        }
+        button{
+            background-color: white;
+            color: blue;
+            border-color: white;
+            font-style: italic;
+            border-radius: 5px;
+            padding: 1% 1% 1% 1%;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Welcome to ATM Application</h1>
+      <a href="{{url_for('register')}}"><button>Register</button></a><br><br>
+       <a href="{{url_for('login')}}" ><button>Login</button></a><br><br>
+    </center>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+           
+            background-position: 0%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .deposit-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+        .deposit-container h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .deposit-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .deposit-container button {
+            width: 100%;
+            padding: 10px;
+            background: #4facfe;
+            background-color: yellow;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .deposit-container button:hover {
+            background: #00c3ff;
+        }
+        label{
+            margin-left: 60px;
+            font-style: italic;
+        }
+        button{
+            background-color:gold ;
+            border: 0%;
+            border-radius: 5px;
+            border-color: gold;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+<img src="https://e7.pngegg.com/pngimages/1013/530/png-clipart-time-value-of-money-investment-lump-sum-balance-saving-service.png" width="50%"/>
+    <label>Your balance : {{balance_amount}}</label>
+    <a href="{{url_for('dashboard',username=username)}}"><button>Back</button></a>
+</body>
+</html>

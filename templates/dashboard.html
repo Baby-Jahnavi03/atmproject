@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-image:url("https://thumbs.dreamstime.com/b/d-rendering-atm-machine-green-grass-background-dollars-air-banking-finance-business-success-management-139097620.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: greenyellow;
+      padding: 15px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 10px;
+      font-style: italic;
+
+    }
+
+    .logo {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-links li a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Dashboard content */
+    .dashboard {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .dashboard h1 {
+      color: #333;
+      margin-bottom: 20px;
+      margin-right: 170px;
+    }
+
+    .dashboard p {
+      color: #666;
+      font-size: 18px;
+       margin-right: 170px;
+       color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">MyBank</div>
+    <ul class="nav-links">
+      <li><a href="{{url_for('deposit',username=username)}}">Deposit</a></li>
+      <li><a href="{{url_for('withdraw',username=username)}}">Withdraw</a></li>
+      <li><a href="{{url_for('balance',username=username)}}">Balance</a></li>
+      <li><a href="{{url_for('statementsdata',username=username)}}">Statements</a></li>
+      <li><a href="{{url_for('accountdelete',username=username)}}"> Delete</a></li>
+      <li><a href="{{url_for('logout')}}">Logout</a></li>
+    </ul>
+  </nav>
+{{username}}
+  <div class="dashboard">
+    <h1>Welcome to Your Dashboard</h1>
+    <p>Select an option from the navigation bar to continue.</p>
+  </div>
+
+</body>
+</html>

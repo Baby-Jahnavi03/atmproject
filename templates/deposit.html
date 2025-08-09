@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: yellow;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .deposit-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+        .deposit-container h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .deposit-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .deposit-container button {
+            width: 100%;
+            padding: 10px;
+            background: yellow;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .deposit-container button:hover {
+            background: #00c3ff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="deposit-container">
+        <h2>Deposit Money</h2>
+        <form method="post">
+            <input type="number" name="amount" placeholder="Enter Amount" required>
+            <button type="submit">Deposit</button>
+        </form>
+    </div>
+<img src="https://w0.peakpx.com/wallpaper/569/361/HD-wallpaper-golden-piggy-bank-coins-money-save-money-concept-deposit-piggy-bank.jpg" width="45%"/>
+</body>
+</html>
